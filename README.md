@@ -1,6 +1,6 @@
 # go-snippet-run
 
-从 Markdown 文件中提取并执行代码块。支持 sh/bash/go/cmd/powershell。
+想临时起个服务、查个 IP、探个端口，还要装一堆东西？没必要。
 
 ## 用法
 
